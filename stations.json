@@ -7,21 +7,13 @@
     "name": "1.FM - Absolute Trance (Euro) Radio",
     "url": "http://strm112.1.fm/trance_mobile_mp3"
   },
-  {
-    "name": "1.FM - Ambient Psychill",
-    "url": "http://strm112.1.fm/ambientpsy_mobile_mp3"
-  },
-  {
+   {
     "name": "1.FM - Amsterdam Trance Radio",
     "url": "http://strm112.1.fm/atr_mobile_mp3"
   },
   {
     "name": "1.FM - BOM Psytrance Radio",
     "url": "http://strm112.1.fm/psytrance_mobile_mp3"
-  },
-  {
-    "name": "109FM",
-    "url": "https://solid48.streamupsolutions.com/proxy/cfujtbgw/109fm"
   },
   {
     "name": "1Mix EDM Radio",
@@ -36,10 +28,6 @@
     "url": "http://fr2.1mix.co.uk:9000/320"
   },
   {
-    "name": "1Mix Radio - Trance (UK) 192kb mp3",
-    "url": "http://fr2.1mix.co.uk:9000/192b"
-  },
-  {
     "name": "1Mix Radio - Trance (UK) 320kb mp3",
     "url": "http://fr2.1mix.co.uk:9000/320b"
   },
@@ -51,25 +39,13 @@
     "name": "AfterHours FM (ah.fm) 192k MP3",
     "url": "http://fr.ah.fm:8000/;"
   },
-  {
-    "name": "AH.FM: Electronic Dance Music | Trance",
-    "url": "https://eu.ah.fm/live"
-  },
-  {
-    "name": "Anon.FM",
-    "url": "https://icecast.anon.fm/radio"
-  },
-  {
+   {
     "name": "Athens Radio Trance",
     "url": "https://cast.streams.ovh:8008/;"
   },
   {
     "name": "Australian Digital Radio Network - Uplifting Trance (MP3)",
     "url": "http://abm22.com.au:8000/CONTAINER63"
-  },
-  {
-    "name": "AVIVmedia",
-    "url": "http://176.9.7.145:8127/stream"
   },
   {
     "name": "Back2Noize Radio",
@@ -360,10 +336,6 @@
     "url": "https://radio-srv1.11one.ru/record192k.mp3"
   },
   {
-    "name": "russkoe radio",
-    "url": "http://23.105.238.4/rusradio128.mp3"
-  },
-  {
     "name": "s1.radioparty1",
     "url": "https://s1.radioparty.pl:8005/"
   },
@@ -375,11 +347,7 @@
     "name": "s1.radioparty3",
     "url": "https://s1.radioparty.pl:8000/house"
   },
-  {
-    "name": "Side Street Radio",
-    "url": "https://www.ophanim.net:8444/s/9780"
-  },
-  {
+   {
     "name": "Skyline EFM Hard Trance",
     "url": "https://hard-trance.stream.laut.fm/hard-trance?pl=m3u"
   },
@@ -387,11 +355,7 @@
     "name": "Studio 21",
     "url": "http://stream.europapluskirov.ru:8000/studio21_kirov"
   },
-  {
-    "name": "SUBURBiA Planet Hardcore",
-    "url": "https://srv01.suburbiaparties.com/listen/suburbia/radio.mp3"
-  },
-  {
+   {
     "name": "Technotune",
     "url": "http://technotune.stream.laut.fm/technotune?t302=2026-11-23_21-01-29&uuid=4db05ee4-76f1-39e3-188a-f32fc2cf4cca"
   },
