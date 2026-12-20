@@ -1,7 +1,11 @@
 [
   {
-    "name": "1.FM - Absolute Trance (Euro) Radio",
-    "url": "http://strm112.1.fm/trance_mobile_mp3"
+    "name": "1.FM - Ambient Psychill",
+    "url": "http://strm112.1.fm/ambientpsy_mobile_mp3"
+  },
+  {
+    "name": "1.FM - Amsterdam Trance Radio",
+    "url": "http://strm112.1.fm/atr_mobile_mp3"
   },
   {
     "name": "1.FM - BOM Psytrance Radio",
@@ -12,40 +16,24 @@
     "url": "http://fr1.1mix.co.uk:8060/"
   },
   {
-    "name": "1Mix Radio - Trance #1 (UK) 192kb mp3",
-    "url": "http://fr2.1mix.co.uk:9000/192"
-  },
-  {
-    "name": "1Mix Radio - Trance #1 (UK) 320kb mp3",
-    "url": "http://fr2.1mix.co.uk:9000/320"
-  },
-  {
-    "name": "1Mix Radio - Trance (UK) 192kb mp3",
-    "url": "http://fr2.1mix.co.uk:9000/192b"
-  },
-  {
     "name": "1Mix Radio - Trance (UK) 320kb mp3",
     "url": "http://fr2.1mix.co.uk:9000/320b"
   },
   {
-    "name": "897",
-    "url": "https://c34.radioboss.fm:8106/stream"
-  },
-  {
-    "name": "AfterHours FM (ah.fm) 192k MP3",
-    "url": "http://fr.ah.fm:8000/;"
+    "name": "AfterHours FM (ah.fm) mp3 192k",
+    "url": "http://fr.ah.fm:8000/live"
   },
   {
     "name": "Athens Radio Trance",
-    "url": "https://cast.streams.ovh:8008/;"
+    "url": "http://cast.streams.ovh:8008/;"
   },
   {
-    "name": "Australian Digital Radio Network - Uplifting Trance (MP3)",
-    "url": "http://abm22.com.au:8000/CONTAINER63"
+    "name": "AVIVmedia",
+    "url": "http://148.251.43.214:8127/stream"
   },
   {
-    "name": "BEST Radio (128Kbps)",
-    "url": "http://stream.radiobest.eu:8000/128"
+    "name": "BEST Radio (192Kbps)",
+    "url": "http://stream.radiobest.eu:8000/192"
   },
   {
     "name": "Bluffphonica",
@@ -73,11 +61,11 @@
   },
   {
     "name": "DanceFMLive Trance",
-    "url": "https://broadcast.dancefmlive.com/radio/8010/radio.mp3"
+    "url": "http://broadcast.dancefmlive.com/radio/8010/radio.mp3"
   },
   {
     "name": "Dancevibes Radio",
-    "url": "https://everestcast.live-streams.nl:8025/stream"
+    "url": "http://everestcast.live-streams.nl:8025/stream"
   },
   {
     "name": "Dancezone",
@@ -92,32 +80,36 @@
     "url": "http://live.borneo.ru:8888/dfm128"
   },
   {
-    "name": "DFM (vdfm)",
-    "url": "https://listen.vdfm.ru:8000/radio7"
-  },
-  {
-    "name": "DJ BronKo",
-    "url": "http://djbronko.stream.laut.fm/djbronko?t302=2026-11-23_21-01-57&uuid=2ef9bd64-6b1a-ac40-837e-6ad12993ae47"
+    "name": "Distinct Energy",
+    "url": "http://solid33.streamupsolutions.com:8144/stream"
   },
   {
     "name": "DJ BronKo",
     "url": "http://djbronko.stream.laut.fm/djbronko?uuid=439f3fd2-54bb-792a-7796-cc8982938d80&t302=2026-11-21_21-49-30"
   },
   {
+    "name": "dj-trigon_manually added",
+    "url": "http://dj-trigon.stream.laut.fm/dj-trigon?ref=radiode&t302=2018-02-28_18-23-31&uuid=f0d4020c-29c6-401f-b5a0-82431ca2bf58"
+  },
+  {
     "name": "Doubleclap Radio",
-    "url": "https://s3.radio.co/scfd7273b2/listen"
+    "url": "http://s3.radio.co/scfd7273b2/listen"
   },
   {
     "name": "EDM Sessions",
-    "url": "https://s2.radio.co/s30844a0f4/listen"
+    "url": "http://s2.radio.co/s30844a0f4/listen"
   },
   {
-    "name": "Energy FM - Dance Music Radio",
-    "url": "https://radio.streemlion.com:1875/stream"
+    "name": "Efecto FM 89.0Mhz",
+    "url": "http://directo.efectofm.es:19000/;"
   },
   {
     "name": "Equinox Radio",
     "url": "http://equinox.shoutca.st:8127/"
+  },
+  {
+    "name": "ETN.fm",
+    "url": "http://8.43.48.6:8130/;"
   },
   {
     "name": "euer-radio (www.Euer - Radio.DE)",
@@ -133,15 +125,11 @@
   },
   {
     "name": "Generation Dance Radio",
-    "url": "https://radio.gen.dance/radio/8030/hd"
-  },
-  {
-    "name": "goa1",
-    "url": "https://trance.out.airtime.pro:8000/trance_a"
+    "url": "http://radio.gen.dance/radio/8030/hd"
   },
   {
     "name": "Goanight",
-    "url": "https://goanight.stream.laut.fm/goanight"
+    "url": "http://goanight.stream.laut.fm/goanight"
   },
   {
     "name": "Haus Radio",
@@ -153,7 +141,7 @@
   },
   {
     "name": "Intense Radio - We love Dance 256K",
-    "url": "https://secure.live-streams.nl/main"
+    "url": "http://secure.live-streams.nl/main"
   },
   {
     "name": "KIDS RAVE RADIO",
@@ -164,40 +152,36 @@
     "url": "http://clubhits.stream.laut.fm/clubhits?uuid=b129fe2b-02f1-4845-a26a-6703ff6f31cb&t302=2026-11-23_21-01-06"
   },
   {
-    "name": "laut.fm - clubhits",
-    "url": "http://clubhits.stream.laut.fm/clubhits?uuid=09e73484-6dbd-defb-c340-a726346e07f5&t302=2026-11-21_21-49-19"
-  },
-  {
     "name": "Laut.FM House-Nation",
     "url": "http://house-nation.stream.laut.fm/house-nation?uuid=15ab9840-7894-bf29-b730-61f31d5de69a&t302=2026-11-23_21-01-19"
   },
   {
-    "name": "Laut.FM House-Nation",
-    "url": "http://house-nation.stream.laut.fm/house-nation?uuid=da848413-0e89-c3bf-0b66-46cc1400110f&t302=2026-11-21_21-49-20"
-  },
-  {
     "name": "laut.fm Psytrancelicious",
-    "url": "http://psytrancelicious.stream.laut.fm/psytrancelicious?t302=2026-11-23_21-01-06&uuid=95f01ff6-b131-77f3-3ec5-f2e86838c5cf"
+    "url": "http://psytrancelicious.stream.laut.fm/psytrancelicious?uuid=6b64fb66-5fec-2a6f-642d-54869c8185e3&t302=2026-12-20_18-27-05"
   },
   {
     "name": "Laut.FM super radio",
-    "url": "http://super-radio.stream.laut.fm/super-radio?uuid=f5ba2a70-9313-4fc3-be4d-06477de6097a&t302=2026-11-23_21-01-46"
+    "url": "http://super-radio.stream.laut.fm/super-radio?t302=2026-12-20_18-27-55&uuid=6930b111-cf73-6f9d-776a-8245b8bf79b1"
+  },
+  {
+    "name": "Leopard Radio - A Spotty Sound",
+    "url": "http://radio-server.imfurry.ru:8000/iceleo192"
   },
   {
     "name": "LIKE FM",
     "url": "http://radiolikefm.stream.laut.fm/radiolikefm?uuid=4a8f4bfe-d25c-e3b4-5998-70b396c06144&t302=2026-11-23_21-01-44"
   },
   {
-    "name": "LoFi Radio",
-    "url": "https://live.lofiradio.ru/vibe_mp3_128"
-  },
-  {
     "name": "maximum",
     "url": "http://maximum.hostingradio.ru/maximum128.mp3"
   },
   {
+    "name": "Mighty Radio Southport",
+    "url": "http://streaming04.liveboxstream.uk:8014/;stream.mp3"
+  },
+  {
     "name": "MixLive - Progressive & Tech-house",
-    "url": "https://strw3.openstream.co/939"
+    "url": "http://strw3.openstream.co/939"
   },
   {
     "name": "MixLive.ie - InsomniaFM",
@@ -209,15 +193,27 @@
   },
   {
     "name": "Nightwave Plaza",
-    "url": "https://radio.plaza.one/mp3"
+    "url": "http://radio.plaza.one/mp3"
+  },
+  {
+    "name": "Noise FM - EDM Radio",
+    "url": "http://play.sas-media.ru/play_256"
+  },
+  {
+    "name": "Party Vibe Radio : Psychedelic Trace",
+    "url": "http://94.130.242.5:8010/stream"
   },
   {
     "name": "Powertrance One",
-    "url": "https://powertrance-one.stream.laut.fm/powertrance-one?t302=2026-11-21_21-49-46&uuid=d4ed990a-ae8b-84cf-86df-50eb8bcd7a3c"
+    "url": "http://powertrance-one.stream.laut.fm/powertrance-one?t302=2026-11-21_21-49-46&uuid=d4ed990a-ae8b-84cf-86df-50eb8bcd7a3c"
   },
   {
     "name": "Progressive Trance Mix",
-    "url": "https://progressive-trance-mix.stream.laut.fm/progressive-trance-mix?t302=2026-11-23_21-01-06&uuid=6a976ee4-c9a3-0cf8-93cc-9598b3e1ec6d"
+    "url": "http://progressive-trance-mix.stream.laut.fm/progressive-trance-mix?t302=2026-11-23_21-01-06&uuid=6a976ee4-c9a3-0cf8-93cc-9598b3e1ec6d"
+  },
+  {
+    "name": "ProgressiveUA",
+    "url": "http://92.5.38.24:8000/radio.mp3"
   },
   {
     "name": "Psyndora Chillout",
@@ -229,7 +225,7 @@
   },
   {
     "name": "Puls Radio - Trance",
-    "url": "https://sc5.gergosnet.com/pulstranceHD.mp3"
+    "url": "http://sc5.gergosnet.com/pulstranceHD.mp3"
   },
   {
     "name": "PulseEDM Dance Music Radio",
@@ -245,15 +241,23 @@
   },
   {
     "name": "Radio AnimKLATU",
-    "url": "https://animklatu.stream.laut.fm/animklatu?t302=2026-11-22_01-22-15&uuid=4942a672-d321-c5f2-c406-edb1b62cbd7f"
+    "url": "http://animklatu.stream.laut.fm/animklatu?t302=2026-11-22_01-22-15&uuid=4942a672-d321-c5f2-c406-edb1b62cbd7f"
   },
   {
     "name": "Radio Disco Party - Club",
-    "url": "https://s3.slotex.pl:7354/stream/1/"
+    "url": "http://s3.slotex.pl:7354/stream/1/"
+  },
+  {
+    "name": "Radio G.V. Media",
+    "url": "http://a13.asurahosting.com:7210/stream"
   },
   {
     "name": "RADIO INSIDE",
     "url": "http://s03.diazol.hu:7230/192"
+  },
+  {
+    "name": "Radio Life Trance",
+    "url": "http://65.108.105.26:7709/stream"
   },
   {
     "name": "RADIO RTO TRANCE",
@@ -262,10 +266,6 @@
   {
     "name": "Radio Sto",
     "url": "http://s3.slotex.pl:7278/stream"
-  },
-  {
-    "name": "Radio Time Out Trance",
-    "url": "https://s3.slotex.pl:7056/stream/1/"
   },
   {
     "name": "radio V SETI",
@@ -277,7 +277,7 @@
   },
   {
     "name": "RadioFTB.net - Trance",
-    "url": "https://play.radioftb.net:8028/;"
+    "url": "http://play.radioftb.net:8028/;"
   },
   {
     "name": "RadiOzora",
@@ -288,28 +288,20 @@
     "url": "http://uk2-pn.mixstream.net:8002/"
   },
   {
-    "name": "RECORD",
-    "url": "https://radio-srv1.11one.ru/record192k.mp3"
-  },
-  {
     "name": "russkoe radio",
     "url": "http://23.105.238.4/rusradio128.mp3"
   },
   {
     "name": "s1.radioparty1",
-    "url": "https://s1.radioparty.pl:8005/"
+    "url": "http://s1.radioparty.pl:8005/"
   },
   {
     "name": "s1.radioparty2",
-    "url": "https://s1.radioparty.pl:7005/"
-  },
-  {
-    "name": "s1.radioparty3",
-    "url": "https://s1.radioparty.pl:8000/house"
+    "url": "http://s1.radioparty.pl:7005/"
   },
   {
     "name": "Skyline EFM Hard Trance",
-    "url": "https://hard-trance.stream.laut.fm/hard-trance?pl=m3u"
+    "url": "http://hard-trance.stream.laut.fm/hard-trance?pl=m3u"
   },
   {
     "name": "Studio 21",
@@ -317,11 +309,7 @@
   },
   {
     "name": "SUBURBiA Planet Hardcore",
-    "url": "https://srv01.suburbiaparties.com/listen/suburbia/radio.mp3"
-  },
-  {
-    "name": "Technotune",
-    "url": "http://technotune.stream.laut.fm/technotune?t302=2026-11-23_21-01-29&uuid=4db05ee4-76f1-39e3-188a-f32fc2cf4cca"
+    "url": "http://srv01.suburbiaparties.com/listen/suburbia/radio.mp3"
   },
   {
     "name": "Technotune",
@@ -332,8 +320,20 @@
     "url": "http://listener3.mp3.tb-group.fm:80/trb.mp3"
   },
   {
+    "name": "Truckers Rave",
+    "url": "http://live.eugenijus.lt:9000/eugenijus"
+  },
+  {
     "name": "UK Bass Radio",
-    "url": "https://s2.ssl-stream.com/listen/uk_bass_radio/stream"
+    "url": "http://s2.ssl-stream.com/listen/uk_bass_radio/stream"
+  },
+  {
+    "name": "Volos Dee Jay 104.5",
+    "url": "http://cast3.radiohost.ovh:8008/stream"
+  },
+  {
+    "name": "XDDance eurodance radio",
+    "url": "http://94.241.171.205:8000/stream"
   },
   {
     "name": "yhju",
@@ -341,15 +341,15 @@
   },
   {
     "name": "Ática FM 106.4",
-    "url": "https://server8.emitironline.com:18571/atica"
+    "url": "http://server8.emitironline.com:18571/atica"
   },
   {
     "name": "Katolickie Radio Ciechanów FM",
-    "url": "https://s1.slotex.pl:7762/;"
+    "url": "http://s1.slotex.pl:7762/;"
   },
   {
     "name": "Katolickie Radio Zamość",
-    "url": "https://n03-eu3.rcs.revma.com/0n8y7mxcay8uv?rj-ttl=5&rj-tok=AAABomwQPJsACzTK3-bu5_J6Jw"
+    "url": "http://n06-eu3.rcs.revma.com/0n8y7mxcay8uv?rj-ttl=5&rj-tok=AAABopSU3awAk80Pge-_mpOwbQ"
   },
   {
     "name": "Radio Maria Belarus",
